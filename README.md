@@ -13,8 +13,8 @@
 <h1 align="center">Zaious · Meng-Han (Martin) Lee</h1>
 
 <p align="center">
-  Generative-AI solutions consultant by day · multi-agent systems researcher by conviction · Taiwan<br/>
-  <sub>生成式 AI 解決方案顧問／多代理系統研究者——把自己運行的系統寫成論文，再拿論文回頭改系統。</sub>
+  Generative-AI solutions consultant by day · independent HCI researcher by conviction · Taiwan<br/>
+  <sub>生成式 AI 解決方案顧問／獨立人機互動研究員——把自己運行的系統寫成論文，再拿論文回頭改系統。</sub>
 </p>
 
 <p align="center">
@@ -92,7 +92,7 @@ deploy, and live inside the systems, then write the theory and check it against 
 - **Toward a Philosophy of Interaction** — preprint, Zenodo. [doi:10.5281/zenodo.21225988](https://doi.org/10.5281/zenodo.21225988)
 - **Idiosyncratic Cognitive Amplification** — preprint, Zenodo. [doi:10.5281/zenodo.20436631](https://doi.org/10.5281/zenodo.20436631)
 - **Before "How to Use It": Locating Generative AI in the Teaching-Learning Structure** — preprint, SSRN, co-authored with a philosopher of education. [doi:10.2139/ssrn.7278438](https://doi.org/10.2139/ssrn.7278438)
-- **2026 conference papers:** two presented at the Taiwan Association for Information Society annual conference on 2026-11-07, both in Traditional Chinese with preprints on Zenodo: companion-AI holding effects ([doi:10.5281/zenodo.24034383](https://doi.org/10.5281/zenodo.24034383)) and accountability in human-in-the-loop multi-agent systems ([doi:10.5281/zenodo.24035869](https://doi.org/10.5281/zenodo.24035869)). One on sensor-embedded props for elderly day care, presented orally at IEEE BMEiCON 2026 in Fukuoka (second author). Accepted: one at the Taiwan Philosophical Association's "Technology, Craft, and Public Philosophy" (AI Philosophy in Taiwan panel).
+- **2026 conference papers:** three in Traditional Chinese, each presented and posted on Zenodo — two at the Taiwan Association for Information Society annual conference on 2026-11-07, on companion-AI holding effects ([doi:10.5281/zenodo.24034383](https://doi.org/10.5281/zenodo.24034383)) and on accountability in human-in-the-loop multi-agent systems ([doi:10.5281/zenodo.24035869](https://doi.org/10.5281/zenodo.24035869)); and one on 2026-11-15 at the Taiwan Philosophical Association's "Technology, Craft, and Public Philosophy" (AI Philosophy in Taiwan panel) ([doi:10.5281/zenodo.24273407](https://doi.org/10.5281/zenodo.24273407), [slides](https://zaious.dev/talk/261115-tpa-philosophy-of-interaction.pdf)). One on sensor-embedded props for elderly day care, presented orally at IEEE BMEiCON 2026 in Fukuoka and published in IEEE Xplore (second author; [doi:10.1109/BMEiCON70815.2026.11773073](https://doi.org/10.1109/BMEiCON70815.2026.11773073)).
 - Earlier: VR metaverse podcasts, *IEEE ICCE-TW 2022*; M.S. Interaction Design, NTUT.
 
 **How the writing gets done.** Under explicit disclosure, with a multi-agent AI collaboration setup I built myself.
@@ -105,6 +105,7 @@ peer review with that disclosure on the page.
 - **2022** — founded PTT's AI_Art board the year ChatGPT launched, writing and enforcing the rules for generated content before any platform had them.
 - **2023–** — generative-AI solutions consultant at dentsu Taiwan: 5+ enterprise PoCs, an AI-literacy programme for 1,000+ staff, government-approved lecturer under Taiwan's SME digital-transformation schemes.
 - **2026–** — [CTO at Lumo](https://lumo-link.com/team), an elder-care AIoT startup; the long-term-care paper above comes from that line.
+- **2026–** — AI and technology education advisor to Hung Jen Catholic High School in Chiayi.
 
 <!-- Optional stats card; remove if you'd rather keep the page static:
 <p align="center"><img src="https://github-readme-stats.vercel.app/api?username=Zaious&show_icons=true&hide_title=true&hide_rank=true" alt="GitHub stats" /></p>
