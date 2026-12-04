@@ -102,7 +102,7 @@ peer review with that disclosure on the page.
 ## Around since the early days
 
 - **2016** — founded and moderated PTT's VR board the year the first Vive shipped; first individual member of Taiwan's VR/AR industry association (TAVAR).
-- **2022** — founded PTT's AI_Art board the year ChatGPT launched, writing and enforcing the rules for generated content before any platform had them.
+- **2022** — founded PTT's AI board the year ChatGPT launched, writing and enforcing the rules for generated content before any platform had them.
 - **2023–** — generative-AI solutions consultant at dentsu Taiwan: 5+ enterprise PoCs, an AI-literacy programme for 1,000+ staff, government-approved lecturer under Taiwan's SME digital-transformation schemes.
 - **2026–** — [CTO at Lumo](https://lumo-link.com/team), an elder-care AIoT startup; the long-term-care paper above comes from that line.
 - **2026–** — AI and technology education advisor to Hung Jen Catholic High School in Chiayi.
