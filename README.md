@@ -6,8 +6,9 @@
   Ruling 2026-09-05: kinkref.org is NOT listed here — the ZAIOUS (Tier 2) profile must not link to Tier 3
   (dossier OPSEC_PSEUDONYMITY §1). Do not add it back even though the public dossier view carries the project.
   GitHub bio (settings page, owner-only) agreed 2026-09-05: "Building agent governance for multi-agent systems."
-  Buy Me a Coffee link: ruled 2026-10-06 to appear here and on the free open-source projects only — not on zaious.dev,
-  the studio site or the résumé (dossier areas/identity/PUBLIC_LINKS.md). Change that file first, then this line.
+  Buy Me a Coffee link: ruled 2026-10-06 to appear here and on the free open-source projects; since 2026-12-06 also on
+  zaious.dev post pages (below the "More posts" list) — not on the rest of zaious.dev, the studio site or the résumé
+  (dossier areas/identity/PUBLIC_LINKS.md). Change that file first, then this line.
 -->
 
 <h1 align="center">Zaious · Meng-Han (Martin) Lee</h1>
