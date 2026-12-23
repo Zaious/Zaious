@@ -20,7 +20,7 @@
 
 <p align="center">
   <a href="https://zaious.dev">zaious.dev</a> ·
-  <a href="https://studio.chroniclecore.com">ChronicleCore Studio</a> ·
+  <a href="https://chroniclecore.com">ChronicleCore Studio</a> ·
   <a href="https://www.linkedin.com/in/zaious">LinkedIn</a> ·
   <a href="https://orcid.org/0009-0007-1685-0877">ORCID</a> ·
   <a href="https://scholar.google.com/citations?user=PksCWTMAAAAJ">Google Scholar</a> ·
@@ -53,34 +53,45 @@ provenance and visibility rules), exported as a brief for agents and as a résum
 
 ## Open source
 
+### Desktop apps
+
+| | What it is | |
+|---|---|---|
+| **[OwnVoice Meet](https://github.com/Zaious/ownvoice-meet)** | For meetings in a second language: live captions with translation, and a reply box that turns what you type in Chinese into short spoken English you read aloud in your own voice. The first version was built the afternoon of my JCDL 2026 online demo and used through it. Windows; macOS in testing. [Download](https://ownvoice.chroniclecore.com/) | ![stars](https://img.shields.io/github/stars/Zaious/ownvoice-meet?style=flat) |
+| **[basesmall](https://github.com/Zaious/basesmall)** | Desktop app that keeps your team's MLB game in a corner of the screen: runners, the count, every pitch, the score. Unofficial. [Download](https://basesmall.chroniclecore.com) | ![stars](https://img.shields.io/github/stars/Zaious/basesmall?style=flat) |
+| **[SmallStocks TW](https://github.com/Zaious/smallstocks-tw)** | The same small-window idea for Taiwan stocks: a few tickers in a corner of the screen, a short card when a price you set is crossed, and an optional local MCP server so an agent can read the same list. Independent. Windows and macOS. [Download](https://smallstocks.chroniclecore.com/) | ![stars](https://img.shields.io/github/stars/Zaious/smallstocks-tw?style=flat) |
+| **[SmalLoL](https://github.com/Zaious/smallol)** | Basesmall's League of Legends sibling: a thin desktop bar with a pro match's score, gold lead and next objectives, plus the draft read live from the broadcast, since the official feed leaves it out. Unofficial. [Download](https://smallol.chroniclecore.com/) | ![stars](https://img.shields.io/github/stars/Zaious/smallol?style=flat) |
+
+### Agent skills and tools
+
 | | What it is | |
 |---|---|---|
 | **[Antigravity: Skills Chronicle](https://github.com/Zaious/Antigravity-Skills-Chronicle)** | VS Code extension — a visual dashboard for managing AI-agent skills. | ![stars](https://img.shields.io/github/stars/Zaious/Antigravity-Skills-Chronicle?style=flat) ![downloads](https://img.shields.io/open-vsx/dt/ChronicleCore/antigravity-skills-chronicle?style=flat&label=Open%20VSX) |
 | **[translate-academic-paper](https://github.com/Zaious/translate-academic-paper)** | Turns a paper PDF into a self-contained bilingual HTML (original / 中文 / side-by-side), with OCR fallback and a verified glossary. | ![stars](https://img.shields.io/github/stars/Zaious/translate-academic-paper?style=flat) |
-| **[journal-atlas](https://github.com/Zaious/journal-atlas)** | Submission advisor that reasons over real journal metadata (399 curated entries) instead of model recall. Also an agent skill. | ![stars](https://img.shields.io/github/stars/Zaious/journal-atlas?style=flat) |
-| **[jev-capability-atlas](https://github.com/Zaious/jev-capability-atlas)** | Bilingual capability map of TypeSafe's Jev: where a calibrated, narrow-decision model holds up and where it breaks, built on real API receipts. Independent, not sponsored by TypeSafe. | ![stars](https://img.shields.io/github/stars/Zaious/jev-capability-atlas?style=flat) |
-| **[basesmall](https://github.com/Zaious/basesmall)** | Desktop app that keeps your team's MLB game in a corner of the screen: runners, the count, every pitch, the score. Unofficial. [Download](https://basesmall.chroniclecore.com) | ![stars](https://img.shields.io/github/stars/Zaious/basesmall?style=flat) |
-| **[SmalLoL](https://github.com/Zaious/smallol)** | Basesmall's League of Legends sibling: a thin desktop bar with a pro match's score, gold lead and next objectives, plus the draft read live from the broadcast, since the official feed leaves it out. Unofficial. [Download](https://smallol.chroniclecore.com/) | ![stars](https://img.shields.io/github/stars/Zaious/smallol?style=flat) |
-| **[OwnVoice Meet](https://github.com/Zaious/ownvoice-meet)** | For meetings in a second language: live captions with translation, and a reply box that turns what you type in Chinese into short spoken English you read aloud in your own voice. The first version was built the afternoon of my JCDL 2026 online demo and used through it. Windows. | ![stars](https://img.shields.io/github/stars/Zaious/ownvoice-meet?style=flat) |
-| **[JevTRPG](https://github.com/Zaious/JevTRPG)** | Paste a résumé, get a 1920s d100 investigator sheet; every skill is one scored question to Jev, and nothing you paste is stored. Unofficial. [Live](https://jevtrpg.chroniclecore.com/?lang=en) | ![stars](https://img.shields.io/github/stars/Zaious/JevTRPG?style=flat) |
-| **[PhilosopherAtlas](https://github.com/Zaious/PhilosopherAtlas)** | Interactive map of 235 philosophers across history and cultures, bilingual. [Live](https://philosopheratlas.chroniclecore.com/) | ![stars](https://img.shields.io/github/stars/Zaious/PhilosopherAtlas?style=flat) |
+| **[anti-pangram-translate](https://github.com/Zaious/anti-pangram-translate)** | Agent skill for authors who write in Chinese: English translation that keeps your way of saying things, with every tested text and its Pangram report in the repo. Independent of Pangram Labs. [Why I made it](https://zaious.dev/posts/15-pangram-harder-to-read-english) | ![stars](https://img.shields.io/github/stars/Zaious/anti-pangram-translate?style=flat) |
+| **[journal-atlas](https://github.com/Zaious/journal-atlas)** | Submission advisor that reasons over cited journal metadata instead of model recall. The JCDL 2026 paper below is about it. Also an agent skill. [Live](https://journal-atlas.chroniclecore.com) | ![stars](https://img.shields.io/github/stars/Zaious/journal-atlas?style=flat) |
 | **[riftbound-chronicle](https://github.com/Zaious/riftbound-chronicle)** | Preparation-phase AI for the Riftbound TCG — deck coach, cited rules consult, and a human-confirmed Player 2 agent — on a sovereign rules core that fails closed on anything it can't model. Not a simulator, not a judge. [Live](https://riftbound-agent.chroniclecore.com/) | ![stars](https://img.shields.io/github/stars/Zaious/riftbound-chronicle?style=flat) |
-| **[Taiwan.md](https://github.com/frank890417/taiwan-md)** | Open-source curated knowledge base about Taiwan for LLMs — collaborator (31 commits upstream). [taiwan.md](https://taiwan.md) | |
 | **[PTT-Alertor-Discord](https://github.com/Zaious/PTT-Alertor-Discord)** | Discord bot that watches PTT boards for keywords and posts rich embeds. | ![stars](https://img.shields.io/github/stars/Zaious/PTT-Alertor-Discord?style=flat) |
+
+### Maps, data and experiments
+
+| | What it is | |
+|---|---|---|
+| **[jev-capability-atlas](https://github.com/Zaious/jev-capability-atlas)** | Bilingual capability map of TypeSafe's Jev: where a calibrated, narrow-decision model holds up and where it breaks, built on real API receipts. Independent, not sponsored by TypeSafe. | ![stars](https://img.shields.io/github/stars/Zaious/jev-capability-atlas?style=flat) |
+| **[PhilosopherAtlas](https://github.com/Zaious/PhilosopherAtlas)** | Interactive map of 235 philosophers across history and cultures, bilingual. [Live](https://philosopheratlas.chroniclecore.com/) | ![stars](https://img.shields.io/github/stars/Zaious/PhilosopherAtlas?style=flat) |
+| **[taiwanciv-party-vote](https://github.com/Zaious/taiwanciv-party-vote)** | Seven Taiwan elections, 2014 to 2026, on a strategy-game hex map that zooms from county to village and polling station; every number traces back to the Central Election Commission's files. Built on [i-am-alvin/taiwanciv](https://github.com/i-am-alvin/taiwanciv). Independent. [Live](https://taiwanciv-party-vote.chroniclecore.com/) | ![stars](https://img.shields.io/github/stars/Zaious/taiwanciv-party-vote?style=flat) |
+| **[JevTRPG](https://github.com/Zaious/JevTRPG)** | Paste a résumé, get a 1920s d100 investigator sheet; every skill is one scored question to Jev, and nothing you paste is stored. Unofficial. [Live](https://jevtrpg.chroniclecore.com/?lang=en) | ![stars](https://img.shields.io/github/stars/Zaious/JevTRPG?style=flat) |
+| **[Taiwan.md](https://github.com/frank890417/taiwan-md)** | Open-source curated knowledge base about Taiwan for LLMs — collaborator (30+ commits upstream). [taiwan.md](https://taiwan.md) | |
 
 ## Things people actually use
 
-Built and run under my studio, [ChronicleCore Studio (編年史記工作室)](https://studio.chroniclecore.com).
+Sites I build and run under my studio, [ChronicleCore Studio (編年史記工作室)](https://chroniclecore.com), next to the open-source work above.
 
 - **[Riftbound 編年史](https://riftbound.chroniclecore.com/)** — Taiwan's player intelligence site for the Riftbound TCG. 3.7–4.6k page views a day (2026-09), 640–970 daily clicks from search (2026-09), most content drafted by an agent skill and curated by hand.
 - **[Riftbound Agent](https://riftbound-agent.chroniclecore.com/)** — the rules-engine side of the same project as a free tool: card database with full rules text, deck builder with import and legality checking; rules assistant and deck coaching next. Built on riftbound-chronicle above, not on a chatbot.
 - **[SummonLibrary 喚書者](https://summonlibrary.chroniclecore.com)** — book search across Taiwanese second-hand inventories, with an MCP server.
 - **[AChanGer 朱藏](https://achanger.chroniclecore.com)** — anime merch intel and card-exchange tool.
-- **[Journal Atlas](https://journal-atlas.chroniclecore.com)** — the hosted version of the submission advisor above.
 - **[KoreaCare 韓妝原價雷達](https://koreacare.chroniclecore.com)** — snap an influencer ad or a package, find the original Korean product, and see how the advertised price compares with live Korean retail prices.
-- **[Basesmall](https://basesmall.chroniclecore.com)** — follow your MLB team from a tiny always-on-top window; free and open source, Windows first.
-- **[SmalLoL](https://smallol.chroniclecore.com/)** — the same idea for League of Legends esports: a quiet desktop bar for the pro match you can't watch, built and tested during the 2026 World Championship.
-- **[JevTRPG](https://jevtrpg.chroniclecore.com/?lang=en)** — a résumé read into a tabletop investigator sheet, in English, 繁體中文 and 日本語.
 
 ## Research
 
