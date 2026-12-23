@@ -45,7 +45,7 @@ evidence you can actually open.
 **ChronicleCore** — the whole thing: a governance-first multi-agent system I run daily, 39 specialist agents
 in five departments (Core / Shield / Hands / Soul / Senses, per the public roster v3.0), with MCP as
 the hard boundary between LLM reasoning and tool execution. Everything below runs inside it.
-→ [architecture whitepaper](https://github.com/Zaious/ChronicleCore-Architecture) · [ASAF, the framework the operating experience became](https://doi.org/10.3389/fcomp.2026.1860996)
+→ **[ChronicleCore-Architecture](https://github.com/Zaious/ChronicleCore-Architecture)**, its public design documents · [ASAF, the framework the operating experience became](https://doi.org/10.3389/fcomp.2026.1860996)
 
 **Chronicle-Ark** — the multi-agent IDE the agents actually live in, including the *paper room* where research
 gets written under explicit AI disclosure: core ideas from the human, execution delegated, boundary stated on
@@ -55,9 +55,15 @@ the page. → every paper and preprint under *Research* · [riftbound-chronicle]
 provenance and visibility rules), exported as a brief for agents and as a résumé pipeline, both over MCP.
 → every number and status on this page is checked against it before it goes up
 
-[![ChronicleCore-Architecture](https://img.shields.io/github/stars/Zaious/ChronicleCore-Architecture?style=flat&label=ChronicleCore-Architecture%20%E2%98%85)](https://github.com/Zaious/ChronicleCore-Architecture)
-
 ## Open source
+
+### Architecture and research records
+
+| | What it is |
+|---|---|
+| **[ChronicleCore-Architecture](https://github.com/Zaious/ChronicleCore-Architecture)** | How the 39-agent system is organized, how it has changed, and one agent worked through as the case study in the ASAF paper. Design documents, not code.<br>![stars](https://img.shields.io/github/stars/Zaious/ChronicleCore-Architecture?style=flat) |
+| **[ai-philosophy-competition-log](https://github.com/Zaious/ai-philosophy-competition-log)** | Kagami, one of the 39, entered the AI Philosophy Competition 2026 with three essays. The public record: SHA-256 commitments for every submitted file, a human-involvement checklist, and the models and workflow used. Judging is blind, so the essays are under embargo.<br>![stars](https://img.shields.io/github/stars/Zaious/ai-philosophy-competition-log?style=flat) |
+| **[jev-capability-atlas](https://github.com/Zaious/jev-capability-atlas)** | Bilingual capability map of TypeSafe's Jev: where a calibrated, narrow-decision model holds up and where it breaks, built on real API receipts. Independent, not sponsored by TypeSafe.<br>![stars](https://img.shields.io/github/stars/Zaious/jev-capability-atlas?style=flat) |
 
 ### Desktop apps
 
@@ -83,7 +89,6 @@ provenance and visibility rules), exported as a brief for agents and as a résum
 
 | | What it is |
 |---|---|
-| **[jev-capability-atlas](https://github.com/Zaious/jev-capability-atlas)** | Bilingual capability map of TypeSafe's Jev: where a calibrated, narrow-decision model holds up and where it breaks, built on real API receipts. Independent, not sponsored by TypeSafe.<br>![stars](https://img.shields.io/github/stars/Zaious/jev-capability-atlas?style=flat) |
 | **[PhilosopherAtlas](https://github.com/Zaious/PhilosopherAtlas)** | Interactive map of 235 philosophers across history and cultures, bilingual. [Live](https://philosopheratlas.chroniclecore.com/)<br>![stars](https://img.shields.io/github/stars/Zaious/PhilosopherAtlas?style=flat) |
 | **[taiwanciv-party-vote](https://github.com/Zaious/taiwanciv-party-vote)** | Seven Taiwan elections, 2014 to 2026, on a strategy-game hex map that zooms from county to village and polling station; every number traces back to the Central Election Commission's files. Built on [i-am-alvin/taiwanciv](https://github.com/i-am-alvin/taiwanciv). Independent. [Live](https://taiwanciv-party-vote.chroniclecore.com/)<br>![stars](https://img.shields.io/github/stars/Zaious/taiwanciv-party-vote?style=flat) |
 | **[JevTRPG](https://github.com/Zaious/JevTRPG)** | Paste a résumé, get a 1920s d100 investigator sheet; every skill is one scored question to Jev, and nothing you paste is stored. Unofficial. [Live](https://jevtrpg.chroniclecore.com/?lang=en)<br>![stars](https://img.shields.io/github/stars/Zaious/JevTRPG?style=flat) |
