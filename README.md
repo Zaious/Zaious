@@ -9,6 +9,8 @@
   Buy Me a Coffee link: ruled 2026-10-06 to appear here and on the free open-source projects; since 2026-12-06 also on
   zaious.dev post pages (below the "More posts" list) — not on the rest of zaious.dev, the studio site or the résumé
   (dossier areas/identity/PUBLIC_LINKS.md). Change that file first, then this line.
+  Picture row (2026-12-23, owner's choice): 39 agents as silhouettes, one per department in front, no picture of the owner,
+  no product screenshots. Counts follow the public roster v3.0; redraw assets/agents/ when the roster changes.
 -->
 
 <h1 align="center">Zaious · Meng-Han (Martin) Lee</h1>
@@ -26,6 +28,10 @@
   <a href="https://scholar.google.com/citations?user=PksCWTMAAAAJ">Google Scholar</a> ·
   <a href="https://buymeacoffee.com/zaious">☕ Buy me a coffee</a>
 </p>
+
+<p align="center"><a href="https://chroniclecore.com/en/team/chief-of-staff/" title="Rin, Core (3 agents)"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/agents/core-dark.png"><img src="assets/agents/core-light.png" width="19.6%" alt="Rin, Core"></picture></a><a href="https://chroniclecore.com/en/team/officer-inquisitor/" title="Justitia, Shield (3 agents)"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/agents/shield-dark.png"><img src="assets/agents/shield-light.png" width="19.6%" alt="Justitia, Shield"></picture></a><a href="https://chroniclecore.com/en/team/eng-devops/" title="Terra, Hands (12 agents)"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/agents/hands-dark.png"><img src="assets/agents/hands-light.png" width="19.6%" alt="Terra, Hands"></picture></a><a href="https://chroniclecore.com/en/team/designer-visual/" title="Ariel, Soul (6 agents)"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/agents/soul-dark.png"><img src="assets/agents/soul-light.png" width="19.6%" alt="Ariel, Soul"></picture></a><a href="https://chroniclecore.com/en/team/chief-scientist/" title="Ethel, Senses (15 agents)"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/agents/senses-dark.png"><img src="assets/agents/senses-light.png" width="19.6%" alt="Ethel, Senses"></picture></a></p>
+
+<p align="center"><sub>The 39 agents I work with. In front: <a href="https://chroniclecore.com/en/team/chief-of-staff/">Rin</a> · <a href="https://chroniclecore.com/en/team/officer-inquisitor/">Justitia</a> · <a href="https://chroniclecore.com/en/team/eng-devops/">Terra</a> · <a href="https://chroniclecore.com/en/team/designer-visual/">Ariel</a> · <a href="https://chroniclecore.com/en/team/chief-scientist/">Ethel</a> · <a href="https://chroniclecore.com/en/team/">meet&nbsp;all&nbsp;39</a></sub></p>
 
 > *Information flows endlessly. Chronicle anchors what matters.*
 
